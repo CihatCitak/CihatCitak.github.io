@@ -407,6 +407,11 @@ main { padding-block-end: var(--section-gap); }
 }
 .education h3 { margin-block-end: 20px; }
 .edu-degree { font-weight: 700; font-size: 1.1875rem; margin-block-end: 6px; }
+.education .cert-title { margin-block: 36px 16px; }
+.certs { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.certs a, .certs strong { display: block; font-weight: 600; line-height: 1.35; color: inherit; }
+.certs a { text-decoration: underline; text-decoration-color: var(--lime); text-underline-offset: 4px; }
+.certs span { display: block; margin-block-start: 2px; font-size: 0.9375rem; opacity: 0.72; }
 
 /* ---------- Motion ---------- */
 .js [data-reveal] {
