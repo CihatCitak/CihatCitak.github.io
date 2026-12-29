@@ -466,7 +466,6 @@ main { padding-block-end: var(--section-gap); }
 
   .timeline-track { flex-direction: column; gap: 4px; }
   .timeline-track li { flex: none; }
-  .timeline-track li.tl-gap { display: none; }
   .timeline-track a {
     height: auto;
     min-height: 48px;
@@ -476,7 +475,7 @@ main { padding-block-end: var(--section-gap); }
     width: max(58%, calc(var(--months) / 41 * 100%));
   }
   .tl-name { white-space: nowrap; }
-  .timeline-track li:nth-child(3) a { width: 100%; }
+  .timeline-track li:nth-child(2) a { width: 100%; }
 
   .game-list a { grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
   .game-list img { width: 56px; height: 56px; }
